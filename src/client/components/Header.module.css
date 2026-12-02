@@ -1,0 +1,74 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  height: var(--header-height);
+}
+
+.wordmark {
+  margin-right: auto;
+  font-size: var(--text-20);
+  font-weight: 800;
+  font-stretch: var(--stretch-expanded);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+/* Phones: wordmark + size chip only; the tab bar carries navigation. */
+.nav,
+.search {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .wordmark {
+    margin-right: var(--space-16);
+    font-size: var(--text-28);
+  }
+
+  .nav {
+    display: flex;
+    margin-right: auto;
+  }
+
+  .nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap);
+    padding: 0 var(--space-12);
+    font-weight: 500;
+    text-decoration: none;
+    text-underline-offset: 8px;
+  }
+
+  .nav a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+
+  .nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+/* Wide screens: the search field replaces the Search link. */
+@media (min-width: 1080px) {
+  .nav .searchLink {
+    display: none;
+  }
+
+  .search {
+    display: flex;
+  }
+}

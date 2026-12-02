@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "footprint",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2026-11-20",
+  "assets": {
+    // Pages, scripts, fonts and images are served as static assets (free, unlimited).
+    // Only API requests run the Worker. Later steps add image and SEO routes here.
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": { "enabled": true }
+}

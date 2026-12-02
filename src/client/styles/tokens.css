@@ -1,0 +1,68 @@
+/* Footprint design tokens: "The Shoebox Label".
+   Neutral and cool, one accent. Status colours are separate from the accent,
+   and status is never shown by colour alone (text label + shape as well). */
+:root {
+  /* Colour */
+  --ink: #111111;
+  --paper: #ffffff;
+  --concrete: #ececea;
+  --graphite: #5c5c5c;
+  --rule: #d4d4d2;
+  --signal: #1f3bff;
+  --on-signal: #ffffff;
+  --scrim: rgb(17 17 17 / 0.45);
+
+  --status-in-stock: #0b7a3e;
+  --status-limited: #9a5b00;
+  --status-out: #8a8a8a;
+
+  /* Type */
+  --font-sans: "Archivo Variable", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --stretch-expanded: 125%;
+
+  --text-12: 0.75rem;
+  --text-14: 0.875rem;
+  --text-16: 1rem;
+  --text-20: 1.25rem;
+  --text-28: 1.75rem;
+  --text-44: 2.75rem;
+  --text-72: 4.5rem;
+  --text-112: 7rem;
+
+  /* Space */
+  --space-4: 0.25rem;
+  --space-8: 0.5rem;
+  --space-12: 0.75rem;
+  --space-16: 1rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+  --space-96: 6rem;
+
+  /* Layout */
+  --max-width: 1440px;
+  --gutter: 16px;
+  --header-height: 56px;
+  --tabbar-height: 56px;
+  --tap: 44px;
+  --tap-size: 48px;
+
+  /* Motion: state changes only */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration: 180ms;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 24px;
+    --header-height: 64px;
+  }
+}
+
+@media (min-width: 1080px) {
+  :root {
+    --gutter: 40px;
+  }
+}

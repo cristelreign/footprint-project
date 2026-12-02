@@ -1,0 +1,58 @@
+.form {
+  display: flex;
+  align-items: stretch;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  appearance: none;
+}
+
+.input::placeholder {
+  color: var(--graphite);
+  opacity: 1;
+}
+
+/* Header field */
+.compact .input {
+  width: 220px;
+  min-height: 40px;
+  padding: 0 var(--space-12);
+  font-size: var(--text-14);
+}
+
+/* Page field: large, the first thing on the homepage and search page */
+.large {
+  width: 100%;
+}
+
+.large .input {
+  min-height: 56px;
+  padding: 0 var(--space-16);
+  font-size: var(--text-16);
+}
+
+@media (min-width: 768px) {
+  .large .input {
+    min-height: 64px;
+    font-size: var(--text-20);
+  }
+}
+
+.submit {
+  min-width: 96px;
+  padding: 0 var(--space-24);
+  background: var(--signal);
+  border: 1px solid var(--signal);
+  color: var(--on-signal);
+  font-weight: 700;
+}
+
+.submit:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+}

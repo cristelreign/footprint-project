@@ -1,0 +1,15 @@
+.page {
+  display: grid;
+  gap: var(--space-32);
+  padding-top: var(--space-48);
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-top: var(--space-64);
+  }
+}
+
+.label {
+  max-width: 560px;
+}

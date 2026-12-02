@@ -1,0 +1,29 @@
+.page {
+  display: grid;
+  gap: var(--space-32);
+  padding-top: var(--space-48);
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-top: var(--space-64);
+  }
+}
+
+.body {
+  display: grid;
+  gap: var(--space-32);
+  max-width: 40em;
+}
+
+.body section {
+  display: grid;
+  gap: var(--space-8);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--ink);
+}
+
+.body h2 {
+  font-size: var(--text-20);
+  font-weight: 700;
+}

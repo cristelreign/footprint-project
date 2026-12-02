@@ -1,0 +1,38 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--tap);
+  padding: 0 var(--space-12);
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  font-size: var(--text-14);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.chip[data-set="false"] {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.chip:hover {
+  background: var(--concrete);
+}
+
+.key {
+  display: none;
+  font-weight: 400;
+  color: var(--graphite);
+}
+
+@media (min-width: 480px) {
+  .key {
+    display: inline;
+  }
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
